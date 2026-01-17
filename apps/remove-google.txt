@@ -1,0 +1,66 @@
+# Google Apps to Remove
+# One package name per line
+# Lines starting with # are comments
+
+# Google Assistant
+com.google.android.apps.googleassistant
+
+# Google Chrome
+com.android.chrome
+
+# Google Fit
+com.google.android.apps.fitness
+
+# Google Home
+com.google.android.apps.chromecast.app
+
+# Google News
+com.google.android.apps.magazines
+
+# Google One
+com.google.android.apps.subscriptions.red
+
+# Google Pay
+com.google.android.apps.walletnfcrel
+
+# Google Podcasts
+com.google.android.apps.podcasts
+
+# Google TV / Play Movies
+com.google.android.videos
+
+# YouTube Music
+com.google.android.apps.youtube.music
+
+# Google Photos
+com.google.android.apps.photos
+
+# YouTube
+com.google.android.youtube
+
+# Google Recorder
+com.google.android.apps.recorder
+
+# Google Files
+com.google.android.apps.nbu.files
+
+# Digital Wellbeing
+com.google.android.apps.wellbeing
+
+# Google Play Books
+com.google.android.apps.books
+
+# Google Play Games
+com.google.android.play.games
+
+# Google Calculator
+com.google.android.calculator
+
+# Google Clock
+com.google.android.deskclock
+
+# Android Auto
+com.google.android.projection.gearhead
+
+# Gboard (using Samsung keyboard)
+com.google.android.inputmethod.latin

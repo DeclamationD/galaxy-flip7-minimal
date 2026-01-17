@@ -1,0 +1,121 @@
+# Samsung Apps to Remove
+# One package name per line
+# Lines starting with # are comments
+
+# Samsung Browser
+com.samsung.android.app.sbrowseredge
+com.sec.android.app.sbrowser
+
+# Bixby (all components)
+com.samsung.android.bixby.agent
+com.samsung.android.bixby.service
+com.samsung.android.visionintelligence
+com.samsung.android.bixby.wakeup
+com.samsung.android.bixbyvision.framework
+
+# Samsung Pay
+com.samsung.android.spay
+com.samsung.android.spayfw
+
+# Samsung Pass
+com.samsung.android.samsungpass
+com.samsung.android.samsungpassautofill
+
+# Samsung Cloud
+com.samsung.android.scloud
+
+# Samsung Free (news/games/tv)
+com.samsung.android.app.spage
+
+# Samsung Global Goals
+com.samsung.sree
+
+# Samsung Members
+com.samsung.android.voc
+
+# Samsung Tips
+com.samsung.android.app.tips
+
+# Galaxy Store
+com.sec.android.app.samsungapps
+
+# Game Launcher & Booster
+com.samsung.android.game.gamehome
+com.samsung.android.game.gametools
+com.samsung.android.game.gos
+
+# Samsung Health
+com.sec.android.app.shealth
+
+# Samsung Calendar
+com.samsung.android.calendar
+
+# Samsung Email
+com.samsung.android.email.provider
+com.wsomacp
+
+# Samsung Voice Recorder
+com.sec.android.app.voicenote
+
+# Samsung AR Zone / AR Emoji
+com.samsung.android.arzone
+com.samsung.android.aremoji
+
+# Samsung Kids
+com.samsung.android.kidsinstaller
+com.sec.android.app.kidshome
+
+# Samsung Themes
+com.samsung.android.themestore
+
+# Samsung Wallpapers
+com.samsung.android.app.dressroom
+
+# Samsung Smart Switch
+com.sec.android.easyMover
+
+# Samsung Magnifier
+com.sec.android.app.magnifier
+
+# Samsung Print Service
+com.samsung.android.printservice.mobileprint
+
+# Samsung Link/Quick Share
+com.samsung.android.app.sharelive
+
+# Samsung SmartThings
+com.samsung.android.oneconnect
+
+# Samsung Routines
+com.samsung.android.app.routines
+
+# Samsung Knox
+com.samsung.android.knox.containercore
+com.samsung.android.knox.analytics.uploader
+
+# Samsung Marketing
+com.samsung.android.mapsagent
+com.samsung.android.ads.specialoffer
+
+# Facebook bloatware
+com.facebook.katana
+com.facebook.system
+com.facebook.appmanager
+com.facebook.services
+
+# Microsoft bloatware
+com.microsoft.office.outlook
+com.microsoft.skydrive
+com.microsoft.office.officehubrow
+com.linkedin.android
+
+# Netflix
+com.netflix.partner.activation
+com.netflix.mediaclient
+
+# Other Samsung services
+com.samsung.android.livestickers
+com.samsung.android.stickercenter
+com.samsung.android.privateshare
+com.samsung.android.service.stplatform
+com.samsung.android.smartsuggestions
