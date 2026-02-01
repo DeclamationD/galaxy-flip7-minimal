@@ -1,66 +1,57 @@
 # Google Apps to Remove
 # One package name per line
 # Lines starting with # are comments
+#
+# Updated: 2026-02-01
+# These packages were tested and confirmed safe to remove
 
-# Google Assistant
-com.google.android.apps.googleassistant
+# ==========================================
+# GOOGLE AI & SEARCH
+# ==========================================
+com.google.android.aicore                # Google AI Core runtime
+com.google.android.apps.bard             # Google Gemini AI chatbot
+com.google.android.apps.aiwallpapers     # AI Wallpaper generator
+com.google.android.googlequicksearchbox  # Google Search/Assistant
+com.google.android.as                    # Android System Intelligence
+com.google.android.as.oss                # Private Compute Services
+com.google.audio.hearing.visualization.accessibility.scribe  # Live Transcribe
+com.google.android.apps.accessibility.voiceaccess  # Voice Access
+com.android.hotwordenrollment.okgoogle   # OK Google hotword
+com.android.hotwordenrollment.xgoogle    # Extended Google hotword
 
-# Google Chrome
-com.android.chrome
+# ==========================================
+# GOOGLE PRIVACY/TELEMETRY
+# ==========================================
+com.google.android.adservices.api        # Ad Services (tracking)
+com.google.mainline.adservices           # Mainline Ad Services
+com.google.mainline.telemetry            # Telemetry
+com.google.android.federatedcompute      # Federated Learning
+com.google.android.ondevicepersonalization.services  # Personalization
+com.google.android.gms.location.history  # Location History
+com.google.android.feedback              # Feedback
 
-# Google Fit
-com.google.android.apps.fitness
+# ==========================================
+# REDUNDANT GOOGLE APPS
+# ==========================================
+com.google.android.apps.turbo            # Device Health (use Samsung Device Care)
+com.google.android.healthconnect.controller  # Health Connect
+com.google.android.health.connect.backuprestore  # Health Connect backup
+com.google.android.printservice.recommendation  # Print recommendations
+com.google.android.apps.carrier.carrierwifi  # Carrier WiFi
 
-# Google Home
-com.google.android.apps.chromecast.app
-
-# Google News
-com.google.android.apps.magazines
-
-# Google One
-com.google.android.apps.subscriptions.red
-
-# Google Pay
-com.google.android.apps.walletnfcrel
-
-# Google Podcasts
-com.google.android.apps.podcasts
-
-# Google TV / Play Movies
-com.google.android.videos
-
-# YouTube Music
-com.google.android.apps.youtube.music
-
-# Google Photos
-com.google.android.apps.photos
-
-# YouTube
-com.google.android.youtube
-
-# Google Recorder
-com.google.android.apps.recorder
-
-# Google Files
-com.google.android.apps.nbu.files
-
-# Digital Wellbeing
-com.google.android.apps.wellbeing
-
-# Google Play Books
-com.google.android.apps.books
-
-# Google Play Games
-com.google.android.play.games
-
-# Google Calculator
-com.google.android.calculator
-
-# Google Clock
-com.google.android.deskclock
-
-# Android Auto
-com.google.android.projection.gearhead
-
-# Gboard (using Samsung keyboard)
-com.google.android.inputmethod.latin
+# ==========================================
+# DO NOT REMOVE - ESSENTIAL
+# ==========================================
+# com.google.android.gms                 # Play Services - CRITICAL
+# com.google.android.gsf                 # Services Framework - CRITICAL
+# com.android.vending                    # Play Store - CRITICAL
+# com.google.android.webview             # WebView - CRITICAL
+# com.google.android.tts                 # Text-to-Speech
+# com.google.android.apps.messaging      # Google Messages (user's SMS app)
+# com.google.android.apps.maps           # Google Maps
+# com.google.android.gm                  # Gmail
+# com.google.android.calendar            # Google Calendar
+# com.google.android.keep                # Google Keep
+# com.google.android.apps.docs           # Google Drive
+# com.google.android.apps.translate      # Google Translate
+# com.google.android.apps.tachyon        # Google Meet

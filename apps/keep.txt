@@ -1,54 +1,87 @@
 # Apps to Keep (Reference)
 # These are essential or useful apps NOT being removed
+#
+# Updated: 2026-02-01
 
 # ==========================================
 # ESSENTIAL SYSTEM (never remove)
 # ==========================================
-com.android.systemui
-com.android.settings
-com.android.phone
-com.android.providers.contacts
-com.android.providers.media
-com.android.providers.downloads
-com.google.android.gms                    # Google Play Services
-com.android.vending                       # Play Store
-com.google.android.gsf                    # Google Services Framework
+com.android.systemui                     # System UI
+com.android.settings                     # Settings
+com.android.phone                        # Phone service
+com.android.providers.contacts           # Contacts database
+com.android.providers.media              # Media database
+com.android.providers.downloads          # Downloads
+com.google.android.gms                   # Google Play Services - CRITICAL
+com.android.vending                      # Play Store - CRITICAL
+com.google.android.gsf                   # Google Services Framework - CRITICAL
+com.google.android.webview               # WebView - CRITICAL
+com.google.android.tts                   # Text-to-Speech
 
 # ==========================================
-# SAMSUNG APPS (keeping)
+# SAMSUNG CORE APPS (keeping)
 # ==========================================
 com.samsung.android.dialer               # Phone app
-com.samsung.android.messaging            # Messages
-com.samsung.android.contacts             # Contacts
+com.samsung.android.incallui             # In-call screen
+com.samsung.android.providers.contacts   # Contacts provider
+com.samsung.android.app.contacts         # Contacts app
 com.sec.android.gallery3d                # Gallery
 com.sec.android.app.myfiles              # Files
 com.sec.android.app.clockpackage         # Clock
 com.sec.android.app.popupcalculator      # Calculator
-com.samsung.android.app.notes            # Notes
 com.samsung.android.honeyboard           # Samsung Keyboard
 com.sec.android.app.camera               # Camera
-com.samsung.android.lool                 # Device Care
-com.samsung.android.app.galaxyfinder     # Search
-com.samsung.android.app.cocktailbarservice  # Edge/cover screen
+com.sec.android.app.launcher             # One UI Home
+com.samsung.android.lool                 # Device Care (battery/storage)
+com.samsung.android.emergency            # Emergency features
 
 # ==========================================
-# GOOGLE APPS (keeping)
+# FLIP COVER SCREEN (required - DO NOT REMOVE)
 # ==========================================
-com.google.ar.lens                       # Google Lens
-com.google.android.apps.docs             # Google Drive
-com.google.android.apps.tachyon          # Google Meet/Duo
-com.google.android.keep                  # Google Keep
+com.samsung.android.app.aodservice       # Cover screen main service - CRITICAL
+com.samsung.android.app.dressroom        # Cover screen wallpapers/styles - CRITICAL for "Add new"
+com.sec.android.app.samsungapps          # Galaxy Store - needed to download cover widgets
+com.samsung.android.mobileservice        # Samsung Account - auth for Galaxy Store
+com.samsung.android.themestore           # Themes - some cover widgets need this
+com.samsung.android.app.routines         # Routines - cover screen automation
+
+# ==========================================
+# SAMSUNG FEATURES (keeping per user choice)
+# ==========================================
+com.samsung.android.smartcallprovider    # Caller ID/spam protection
+com.samsung.android.app.interpreter      # Real-time translator
+com.samsung.android.visual.cloudcore     # Camera cloud AI
+com.samsung.android.vision.model         # Camera vision model
+com.samsung.android.app.dofviewer        # 3D/Depth photo viewer
+com.samsung.android.motionphoto.app      # Motion Photo viewer
+com.samsung.android.smartmirroring       # Smart View/Screen casting
+com.samsung.android.hdmapp               # HDMI/DEX output
+com.samsung.android.settingshelper       # Settings Helper
+com.samsung.android.camerasdkservice     # Camera SDK
+com.samsung.android.cameraxservice       # CameraX service
+com.samsung.android.singletake.service   # Single Take camera
+com.samsung.android.photoremasterservice # Photo Remaster AI
+com.sec.android.mimage.photoretouching   # Photo retouching
+
+# ==========================================
+# GOOGLE APPS (keeping per user choice)
+# ==========================================
+com.google.android.apps.messaging        # Google Messages (primary SMS)
 com.google.android.apps.maps             # Google Maps
 com.google.android.gm                    # Gmail
 com.google.android.calendar              # Google Calendar
+com.google.android.keep                  # Google Keep
+com.google.android.apps.docs             # Google Drive
 com.google.android.apps.translate        # Google Translate
-com.google.android.soundpicker           # Sounds (ringtones)
-com.google.android.contacts              # Google Contacts sync
-com.google.android.apps.turbo            # Device Health Services
-com.google.android.tts                   # Text-to-Speech
+com.google.android.apps.tachyon          # Google Meet
 
 # ==========================================
-# THIRD PARTY (user choice)
+# THIRD PARTY (user installed)
 # ==========================================
+org.videolan.vlc                         # VLC (default video player)
+org.mozilla.firefox                      # Firefox
+org.thoughtcrime.securesms               # Signal
+org.telegram.messenger                   # Telegram
+com.whatsapp                             # WhatsApp
 com.spotify.music                        # Spotify
-# Firefox (install from Play Store)
+com.anthropic.claude                     # Claude

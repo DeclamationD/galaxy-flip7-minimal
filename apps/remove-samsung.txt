@@ -1,121 +1,137 @@
 # Samsung Apps to Remove
 # One package name per line
 # Lines starting with # are comments
+#
+# Updated: 2026-02-01
+# These packages were tested and confirmed safe to remove
 
-# Samsung Browser
-com.samsung.android.app.sbrowseredge
-com.sec.android.app.sbrowser
+# ==========================================
+# SAMSUNG AI (except camera-related)
+# ==========================================
+com.samsung.android.aicore               # Samsung AI Core runtime
+com.samsung.android.mhs.ai               # Samsung AI service
+com.samsung.android.rubin.app            # Customization Service (usage learning)
+com.samsung.android.intellivoiceservice  # Voice intelligence
+com.samsung.android.offline.languagemodel  # Offline language model
+com.samsung.android.bixby.ondevice.enus  # Bixby English offline
+com.samsung.android.bixby.ondevice.esus  # Bixby Spanish offline
+com.samsung.android.nmt.apps.t2t.languagepack.enesus  # Translation pack
+com.samsung.android.callassistant        # AI Call Assistant
 
-# Bixby (all components)
-com.samsung.android.bixby.agent
-com.samsung.android.bixby.service
-com.samsung.android.visionintelligence
-com.samsung.android.bixby.wakeup
-com.samsung.android.bixbyvision.framework
+# ==========================================
+# SAMSUNG TELEMETRY/TRACKING
+# ==========================================
+com.samsung.android.da.daagent           # Device Analytics Agent
+com.samsung.android.dqagent              # Device Quality Agent
+com.samsung.android.gru                  # Samsung GRU telemetry
+com.samsung.sait.sohservice              # Samsung AI Technology service
+com.samsung.android.beaconmanager        # Bluetooth beacon tracking
+com.samsung.android.ipsgeofence          # Indoor positioning geofencing
 
-# Samsung Pay
-com.samsung.android.spay
-com.samsung.android.spayfw
+# ==========================================
+# SAMSUNG BLOATWARE
+# ==========================================
+com.samsung.android.tvplus               # Samsung TV Plus (ads)
+com.samsung.android.dynamiclock          # Dynamic Lock Screen (ads)
+com.samsung.android.themecenter          # Theme Center (NOT dressroom!)
+com.samsung.android.forest               # Samsung Digital Wellbeing (redundant)
+com.samsung.android.game.gos             # Game Optimizing Service
+com.samsung.android.app.watchmanager     # Galaxy Wearable
+com.samsung.android.app.watchmanagerstub # Galaxy Wearable stub
+com.samsung.accessory.budsunitemgr       # Galaxy Buds manager
+com.samsung.android.app.updatecenter     # Galaxy Store update manager
+com.samsung.android.app.find             # Samsung Find
+com.samsung.android.fmm                  # Find My Mobile
+com.samsung.android.video                # Samsung Video Player (use VLC)
+com.samsung.android.app.notes            # Samsung Notes
+com.samsung.android.app.reminder         # Samsung Reminder
+com.samsung.android.app.sketchbook       # Penup/Sketchbook
+com.samsung.android.inputshare           # Multi-device keyboard sharing
+com.samsung.android.mdx                  # Multi-Device Experience
+com.samsung.android.mdx.kit              # MDX kit
+com.samsung.android.mcfserver            # Multi-device communication
+com.samsung.android.mcfds                # MCF data sync
+com.samsung.android.allshare.service.mediashare  # Media sharing
+com.samsung.android.smartswitchassistant # Smart Switch Assistant
+com.sec.android.easyMover.Agent          # Smart Switch Agent
+com.samsung.android.easysetup            # Easy Setup
+com.samsung.android.carkey               # Digital Car Key
+com.samsung.android.coldwalletservice    # Crypto Wallet
+com.samsung.android.ledcasesuit          # LED Case support
+com.samsung.android.app.parentalcare     # Parental Controls
+com.samsung.android.widget.pictureframe  # Picture Frame widget
+com.samsung.android.app.moments          # Story/Moments
+com.samsung.storyservice                 # Story Service
+com.samsung.mediasearch                  # Media Search
+com.samsung.mfcontents                   # MF Contents
 
-# Samsung Pass
-com.samsung.android.samsungpass
-com.samsung.android.samsungpassautofill
+# ==========================================
+# AR EMOJI & STICKERS
+# ==========================================
+com.samsung.android.app.camera.sticker.facearavatar.preload  # AR Emoji stickers
+com.samsung.android.aremojieditor        # AR Emoji Editor
+com.sec.android.mimage.avatarstickers    # Avatar stickers
+com.samsung.android.liveeffectservice    # Live camera effects
+com.sec.android.autodoodle.service       # Auto Doodle
 
-# Samsung Cloud
-com.samsung.android.scloud
+# ==========================================
+# SAMSUNG TTS (redundant with Google TTS)
+# ==========================================
+com.samsung.SMT                          # Samsung TTS engine
+com.samsung.SMT.lang_en_us_l03           # Samsung TTS English
+com.samsung.SMT.lang_es_mx_f00           # Samsung TTS Spanish (Mexico)
+com.samsung.SMT.lang_es_us_l01           # Samsung TTS Spanish (US)
+com.samsung.SMT.lang_pt_br_l01           # Samsung TTS Portuguese
 
-# Samsung Free (news/games/tv)
-com.samsung.android.app.spage
+# ==========================================
+# KNOX ENTERPRISE (if not work-managed)
+# ==========================================
+com.samsung.android.knox.app.networkfilter  # Knox network filtering
+com.samsung.android.knox.attestation     # Knox attestation
+com.samsung.android.knox.er              # Knox Enrollment
+com.samsung.android.knox.kfbp            # Knox KFBP
+com.samsung.android.knox.knnr            # Knox KNNR
+com.samsung.android.knox.kpecore         # Knox Platform Enterprise
+com.samsung.android.knox.mpos            # Knox Mobile POS
+com.samsung.android.knox.pushmanager     # Knox Push
+com.samsung.android.knox.sandbox         # Knox Sandbox
+com.samsung.android.mdm                  # Mobile Device Management
+com.samsung.klmsagent                    # Knox License Management
+com.sec.enterprise.knox.cloudmdm.smdms   # Cloud MDM
+com.knox.vpn.proxyhandler                # Knox VPN proxy
 
-# Samsung Global Goals
-com.samsung.sree
+# ==========================================
+# S-PEN (Flip 7 has no S-Pen)
+# ==========================================
+com.samsung.android.aircommandmanager    # Air Command (S-Pen menu)
 
-# Samsung Members
-com.samsung.android.voc
+# ==========================================
+# THIRD-PARTY BLOATWARE
+# ==========================================
+com.hiya.star                            # Hiya Caller ID (carrier)
+com.microsoft.appmanager                 # Microsoft App Manager
+com.osp.app.signin                       # Partner sign-in
+com.wssyncmldm                           # Carrier device management
 
-# Samsung Tips
-com.samsung.android.app.tips
-
-# Galaxy Store
-com.sec.android.app.samsungapps
-
-# Game Launcher & Booster
-com.samsung.android.game.gamehome
-com.samsung.android.game.gametools
-com.samsung.android.game.gos
-
-# Samsung Health
-com.sec.android.app.shealth
-
-# Samsung Calendar
-com.samsung.android.calendar
-
-# Samsung Email
-com.samsung.android.email.provider
-com.wsomacp
-
-# Samsung Voice Recorder
-com.sec.android.app.voicenote
-
-# Samsung AR Zone / AR Emoji
-com.samsung.android.arzone
-com.samsung.android.aremoji
-
-# Samsung Kids
-com.samsung.android.kidsinstaller
-com.sec.android.app.kidshome
-
-# Samsung Themes
-com.samsung.android.themestore
-
-# Samsung Wallpapers
-com.samsung.android.app.dressroom
-
-# Samsung Smart Switch
-com.sec.android.easyMover
-
-# Samsung Magnifier
-com.sec.android.app.magnifier
-
-# Samsung Print Service
-com.samsung.android.printservice.mobileprint
-
-# Samsung Link/Quick Share
-com.samsung.android.app.sharelive
-
-# Samsung SmartThings
-com.samsung.android.oneconnect
-
-# Samsung Routines
-com.samsung.android.app.routines
-
-# Samsung Knox
-com.samsung.android.knox.containercore
-com.samsung.android.knox.analytics.uploader
-
-# Samsung Marketing
-com.samsung.android.mapsagent
-com.samsung.android.ads.specialoffer
-
-# Facebook bloatware
-com.facebook.katana
-com.facebook.system
-com.facebook.appmanager
-com.facebook.services
-
-# Microsoft bloatware
-com.microsoft.office.outlook
-com.microsoft.skydrive
-com.microsoft.office.officehubrow
-com.linkedin.android
-
-# Netflix
-com.netflix.partner.activation
-com.netflix.mediaclient
-
-# Other Samsung services
-com.samsung.android.livestickers
-com.samsung.android.stickercenter
-com.samsung.android.privateshare
-com.samsung.android.service.stplatform
-com.samsung.android.smartsuggestions
+# ==========================================
+# DO NOT REMOVE - CRITICAL FOR FLIP
+# ==========================================
+# com.samsung.android.app.aodservice     # Cover screen service - CRITICAL
+# com.samsung.android.app.dressroom      # Cover screen wallpapers - CRITICAL
+# com.sec.android.app.samsungapps        # Galaxy Store - needed for cover widgets
+# com.samsung.android.mobileservice      # Samsung Account - needed for Galaxy Store
+# com.samsung.android.themestore         # Themes - some cover widgets need this
+# com.samsung.android.app.routines       # Routines - cover screen automation
+# com.samsung.android.app.cocktailbarservice  # Edge panels (older Flip reference)
+# com.samsung.android.dialer             # Phone app - CRITICAL
+# com.samsung.android.incallui           # In-call UI - CRITICAL
+# com.sec.android.app.camera             # Camera - CRITICAL
+# com.sec.android.gallery3d              # Gallery - CRITICAL
+# com.sec.android.app.myfiles            # Files - CRITICAL
+# com.samsung.android.honeyboard         # Keyboard - CRITICAL
+# com.sec.android.app.launcher           # Home screen - CRITICAL
+# com.samsung.android.lool               # Device Care
+# com.samsung.android.smartcallprovider  # Caller ID/spam protection
+# com.samsung.android.app.interpreter    # Real-time translator
+# com.samsung.android.visual.cloudcore   # Camera cloud AI
+# com.samsung.android.vision.model       # Camera vision model
